@@ -1,0 +1,6 @@
+{
+  "ID_DO_APARELHO": {
+    "1": { "nome": "Luz de teto", "rotulo": "Teto", "tipo": "lampada" },
+    "2": { "nome": "LED dos armários", "rotulo": "LED", "tipo": "led" }
+  }
+}

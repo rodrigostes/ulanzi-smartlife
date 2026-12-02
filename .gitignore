@@ -1,0 +1,13 @@
+node_modules/
+
+# Gerados na instalação / com dados da SUA casa (chaves dos aparelhos!)
+*.ulanziPlugin/segredo.json
+*.ulanziPlugin/dispositivos.json
+*.ulanziPlugin/personalizar.json
+*.ulanziPlugin/manifest.json
+*.ulanziPlugin/debug.log
+*.ulanziPlugin/assets/
+*.ulanziPlugin/arte/fundo.png
+*.ulanziPlugin/arte/_previa.png
+
+__pycache__/

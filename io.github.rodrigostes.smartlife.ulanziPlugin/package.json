@@ -1,0 +1,10 @@
+{
+  "name": "ulanzi-smartlife",
+  "version": "1.0.0",
+  "description": "Plugin do Ulanzi Studio que vira botão para cada aparelho Wi-Fi do Smart Life / Tuya",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "sincronizar": "node plugin/sincronizar.js" },
+  "dependencies": { "tuyapi": "7.7.1", "ws": "8.21.0" }
+}
